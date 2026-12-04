@@ -21,7 +21,7 @@ export default function Navbar() {
     <header className="site-header">
       <div className="nav-inner">
         <button className="mobile-menu icon-button" onClick={() => setMenuOpen(true)} aria-label="Open menu"><Menu size={21} /></button>
-        <Link className="brand" to="/"><span className="brand-mark"><BookOpen size={22} strokeWidth={1.5} /></span><span>the reading room<small>BOOKS FOR CURIOUS MINDS</small></span></Link>
+        <Link className="brand" to="/"><span className="brand-mark"><BookOpen size={22} strokeWidth={1.5} /></span><span>Freshers Guru<small>KNOWLEDGE &amp; CAREER GROWTH</small></span></Link>
         <nav className="desktop-nav">{links.map(([label, path]) => <NavLink key={label} to={path} end={path === '/'}>{label}</NavLink>)}</nav>
         <div className="nav-actions">
           <button className="icon-button" onClick={() => setSearchOpen(value => !value)} aria-label="Search"><Search size={19} /></button>
@@ -33,7 +33,7 @@ export default function Navbar() {
     </header>
     <AnimatePresence>{menuOpen && <motion.div className="mobile-menu-overlay" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setMenuOpen(false)}>
       <motion.div className="mobile-drawer" initial={{ x: -320 }} animate={{ x: 0 }} exit={{ x: -320 }} onClick={event => event.stopPropagation()}>
-        <div className="drawer-heading"><Link className="brand" to="/" onClick={() => setMenuOpen(false)}><BookOpen size={22} /> the reading room</Link><button className="icon-button" onClick={() => setMenuOpen(false)} aria-label="Close menu"><X size={20} /></button></div>
+        <div className="drawer-heading"><Link className="brand" to="/" onClick={() => setMenuOpen(false)}><BookOpen size={22} /> Freshers Guru</Link><button className="icon-button" onClick={() => setMenuOpen(false)} aria-label="Close menu"><X size={20} /></button></div>
         {links.map(([label, path]) => <Link key={label} to={path} onClick={() => setMenuOpen(false)}>{label}</Link>)}
         <form className="drawer-search" onSubmit={submitSearch}><input value={query} onChange={event => setQuery(event.target.value)} placeholder="Find your next read" /><button aria-label="Search"><Search size={18} /></button></form>
         <Link to="/wishlist" onClick={() => setMenuOpen(false)}>Wishlist <span>{wishlist.length}</span></Link><Link to="/cart" onClick={() => setMenuOpen(false)}>Your bag <span>{cartCount}</span></Link>

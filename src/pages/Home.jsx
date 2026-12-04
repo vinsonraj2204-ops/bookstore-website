@@ -10,7 +10,7 @@ import Newsletter from '../components/Newsletter'
 const quotes = [
   { name: 'Ananya Mehta', city: 'Pune', text: 'It feels like the books find you here. My last parcel arrived wrapped so beautifully I almost didn’t want to open it.' },
   { name: 'Rohan Shah', city: 'Mumbai', text: 'Finally, a bookstore that gets my taste. Their recommendations have sent me down the loveliest rabbit holes.' },
-  { name: 'Mira Kapoor', city: 'Bengaluru', text: 'A little ritual now: tea, a new Reading Room parcel, and absolutely nowhere else to be.' },
+  { name: 'Mira Kapoor', city: 'Bengaluru', text: 'A little ritual now: tea, a new Freshers Guru parcel, and absolutely nowhere else to be.' },
 ]
 
 export default function Home() {
@@ -22,7 +22,7 @@ export default function Home() {
       <div className="hero-texture" />
       <div className="hero-content">
         <motion.div className="hero-copy" initial={{ opacity: 0, x: -18 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: .65 }}>
-          <span className="eyebrow"><i /> A BOOKSHOP FOR THE CURIOUS</span>
+          <span className="eyebrow"><i /> Your Gateway to Knowledge and Career Growth.</span>
           <h1>Every book opens<br />a <em>new world.</em></h1>
           <p>Stories that stir something in you. Ideas that shift your perspective. Your next favourite is waiting.</p>
           <div className="hero-actions"><Link className="button button-dark" to="/explore">Explore the collection <ArrowRight size={16} /></Link><Link className="text-link" to="/explore?sort=popular">Discover bestsellers <ArrowUpRight size={16} /></Link></div>

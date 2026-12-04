@@ -13,7 +13,7 @@ export default function BookCard({ book, index = 0 }) {
       <div className="book-cover-wrap">
         <Link to={`/book/${book.id}`} className="book-cover" style={{ backgroundColor: book.color }} aria-label={`View ${book.title}`}>
           {!broken && <img src={book.cover} alt={`Cover of ${book.title}`} loading="lazy" onError={() => setBroken(true)} />}
-          {broken && <span className="cover-fallback"><small>THE READING ROOM EDITION</small><strong>{book.title}</strong><i>{book.author}</i></span>}
+          {broken && <span className="cover-fallback"><small>FRESHERS GURU EDITION</small><strong>{book.title}</strong><i>{book.author}</i></span>}
           <span className="cover-shadow" />
         </Link>
         {book.tag && <span className={`book-tag ${book.tag === 'New arrival' ? 'tag-new' : ''}`}>{book.tag}</span>}
